@@ -1,0 +1,28 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'product_details_model.dart';
+
+// **************************************************************************
+// JsonSerializableGenerator
+// **************************************************************************
+
+ProductDetailsModel _$ProductDetailsModelFromJson(Map<String, dynamic> json) =>
+    ProductDetailsModel(
+      id: (json['id'] as num).toInt(),
+      title: json['title'] as String,
+      price: (json['price'] as num).toDouble(),
+      category: json['category'] as String,
+      description: json['description'] as String,
+      image: json['image'] as String,
+    );
+
+Map<String, dynamic> _$ProductDetailsModelToJson(
+        ProductDetailsModel instance) =>
+    <String, dynamic>{
+      'id': instance.id,
+      'title': instance.title,
+      'price': instance.price,
+      'description': instance.description,
+      'category': instance.category,
+      'image': instance.image,
+    };
